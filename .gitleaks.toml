@@ -1,0 +1,19 @@
+# Gitleaks configuration file
+# https://github.com/gitleaks/gitleaks
+
+[extend]
+# Use the default gitleaks rules
+useDefault = true
+
+[allowlist]
+description = "Allowlist for known false positives"
+
+# Exclude vendor directories (third-party code)
+paths = [
+    '''vendor/''',
+]
+
+# You can also add specific patterns if needed
+# regexes = [
+#     '''your-pattern-here''',
+# ]

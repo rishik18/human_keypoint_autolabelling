@@ -1,0 +1,21 @@
+# Default processing configuration for human_keypoint_autolabelling
+#
+# Model paths are relative to this repo root.
+#
+# Override at the command line or copy this file and edit.
+
+# ── Model checkpoints ────────────────────────────────────────────────────────
+camerahmr_checkpoint: "data/pretrained-models/camerahmr_checkpoint_cleaned.ckpt"
+cam_model_checkpoint: "data/pretrained-models/cam_model_cleaned.ckpt"
+detectron_config: "vendor/camerahmr/core/utils/cascade_mask_rcnn_vitdet_h_75ep.py"
+detectron_checkpoint: "data/pretrained-models/model_final_f05665.pkl"
+smpl_model_path: "data/models/SMPL/SMPL_NEUTRAL.pkl"
+
+# ── Processing ───────────────────────────────────────────────────────────────
+device: "cuda"               # "cuda" or "cpu"
+detection_threshold: 0.25    # Detectron2 person-detection score threshold
+batch_size: 32               # Images per batch for SMPL inference
+
+# ── Output ───────────────────────────────────────────────────────────────────
+save_visualizations: false   # Save overlay images (--save-viz)
+verbose_logging: false       # Write info-level logs (--verbose)

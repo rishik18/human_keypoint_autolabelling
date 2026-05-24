@@ -1,0 +1,22 @@
+# Repo-local runtime assets.
+#
+# Values can be absolute paths or paths relative to the repo root.
+# Environment variables with the `HKA_*` names override these entries.
+
+camerahmr_checkpoint: "data/pretrained-models/camerahmr_checkpoint_cleaned.ckpt"
+cam_model_checkpoint: "data/pretrained-models/cam_model_cleaned.ckpt"
+detectron_checkpoint: "data/pretrained-models/model_final_f05665.pkl"
+detectron_config: "vendor/camerahmr/core/utils/cascade_mask_rcnn_vitdet_h_75ep.py"
+smpl_mean_params: "data/smpl_mean_params.npz"
+smpl_model_path: "data/models/SMPL/SMPL_NEUTRAL.pkl"
+smpl_model_folder: "data/models"
+
+# Optional training/evaluation assets used by the vendored CameraHMR modules.
+smpl_to_j19: "data/train-eval-utils/SMPL_to_J19.pkl"
+joint_regressor_train_extra: "data/train-eval-utils/J_regressor_extra.npy"
+smplx2smpl: "data/train-eval-utils/smplx2smpl.pkl"
+downsample_mat: "data/train-eval-utils/downsample_mat.pkl"
+regressor_h36m: "data/train-eval-utils/J_regressor_h36m.npy"
+smplx_model_dir: "data/models/SMPLX"
+smpl_model_dir: "data/models/SMPL"
+vitpose_backbone: "data/train-eval-utils/vitpose_backbone.pth"

@@ -1,0 +1,112 @@
+# Example keypoint configuration
+#
+# Defines 12 custom surface markers across major body regions.
+# Use gui_define.py to create your own interactively.
+
+keypoint_set_name: "example_body_markers"
+description: "Sample keypoints covering upper and lower body"
+model_type: "smpl"
+created_date: "2025-03-17"
+
+keypoints:
+  # ── Torso ──────────────────────────────────────────────────────────────────
+  - name: "chest_front"
+    joint_a: "spine2"
+    joint_a_id: 6
+    joint_b: "spine3"
+    joint_b_id: 9
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  - name: "chest_back"
+    joint_a: "spine2"
+    joint_a_id: 6
+    joint_b: "spine3"
+    joint_b_id: 9
+    length_percentage: 0.5
+    azimuth_deg: 180.0
+
+  # ── Right arm ──────────────────────────────────────────────────────────────
+  - name: "right_upper_arm_lateral"
+    joint_a: "right_shoulder"
+    joint_a_id: 17
+    joint_b: "right_elbow"
+    joint_b_id: 19
+    length_percentage: 0.5
+    azimuth_deg: 90.0
+
+  - name: "right_forearm_dorsal"
+    joint_a: "right_elbow"
+    joint_a_id: 19
+    joint_b: "right_wrist"
+    joint_b_id: 21
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  - name: "right_wrist_radial"
+    joint_a: "right_wrist"
+    joint_a_id: 21
+    joint_b: "right_hand"
+    joint_b_id: 23
+    length_percentage: 0.1
+    azimuth_deg: 90.0
+
+  # ── Left arm ───────────────────────────────────────────────────────────────
+  - name: "left_upper_arm_lateral"
+    joint_a: "left_shoulder"
+    joint_a_id: 16
+    joint_b: "left_elbow"
+    joint_b_id: 18
+    length_percentage: 0.5
+    azimuth_deg: 270.0
+
+  - name: "left_forearm_dorsal"
+    joint_a: "left_elbow"
+    joint_a_id: 18
+    joint_b: "left_wrist"
+    joint_b_id: 20
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  # ── Right leg ──────────────────────────────────────────────────────────────
+  - name: "right_thigh_front"
+    joint_a: "right_hip"
+    joint_a_id: 2
+    joint_b: "right_knee"
+    joint_b_id: 5
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  - name: "right_shin_front"
+    joint_a: "right_knee"
+    joint_a_id: 5
+    joint_b: "right_ankle"
+    joint_b_id: 8
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  # ── Left leg ───────────────────────────────────────────────────────────────
+  - name: "left_thigh_front"
+    joint_a: "left_hip"
+    joint_a_id: 1
+    joint_b: "left_knee"
+    joint_b_id: 4
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  - name: "left_shin_front"
+    joint_a: "left_knee"
+    joint_a_id: 4
+    joint_b: "left_ankle"
+    joint_b_id: 7
+    length_percentage: 0.5
+    azimuth_deg: 0.0
+
+  # ── Head ───────────────────────────────────────────────────────────────────
+  - name: "forehead"
+    joint_a: "neck"
+    joint_a_id: 12
+    joint_b: "head"
+    joint_b_id: 15
+    length_percentage: 0.8
+    azimuth_deg: 0.0
